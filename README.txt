@@ -137,5 +137,5 @@ These issues were cleaned using Excel functions such as:
 
 ## 👤 Author
 
-**Olawale Lanade**
+**Olufunmilola Lanade**
 Healthcare Data Analytics | Excel | SQL | Power BI
